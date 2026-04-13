@@ -1,6 +1,6 @@
 import { useEffect, useRef } from 'react'
 import { ProductCard } from '../components/ProductCard'
-import { useListing } from '../context/ListingContext'
+import { useListing } from '../hooks/useListing'
 import './ListingScreen.css'
 
 /**

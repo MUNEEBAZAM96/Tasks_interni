@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { ListingProvider } from './context/ListingContext'
+import { ListingProvider } from './context/ListingProvider'
 import { FormScreen } from './screens/FormScreen'
 import { HomeScreen } from './screens/HomeScreen'
 import { ListingScreen } from './screens/ListingScreen'

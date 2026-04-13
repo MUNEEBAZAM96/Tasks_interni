@@ -1,11 +1,5 @@
-import {
-  createContext,
-  useCallback,
-  useContext,
-  useEffect,
-  useMemo,
-  useState,
-} from 'react'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { ListingContext } from './listingContext'
 import { fetchListingItems } from '../services/listingData'
 
 /** @typedef {'price-asc' | 'price-desc' | 'name' | ''} SortOption */
@@ -17,27 +11,6 @@ import { fetchListingItems } from '../services/listingData'
  * @property {string} image
  * @property {number} price
  */
-
-/**
- * @typedef {Object} ListingContextValue
- * @property {ListingItem[]} items
- * @property {ListingItem[]} visibleItems
- * @property {boolean} loading
- * @property {string | null} error
- * @property {string} search
- * @property {string} debouncedSearch
- * @property {boolean} isSearchPending
- * @property {(v: string) => void} setSearch
- * @property {SortOption} sortBy
- * @property {(v: SortOption) => void} setSortBy
- * @property {boolean} hasMore
- * @property {() => void} loadMore
- * @property {() => void} refetch
- * @property {number} totalFiltered
- */
-
-/** @type {import('react').Context<ListingContextValue | null>} */
-const ListingContext = createContext(null)
 
 const PAGE_SIZE = 8
 const DEBOUNCE_MS = 500
@@ -164,12 +137,4 @@ export function ListingProvider({ children }) {
   return (
     <ListingContext.Provider value={value}>{children}</ListingContext.Provider>
   )
-}
-
-export function useListing() {
-  const ctx = useContext(ListingContext)
-  if (!ctx) {
-    throw new Error('useListing must be used within a ListingProvider')
-  }
-  return ctx
 }
