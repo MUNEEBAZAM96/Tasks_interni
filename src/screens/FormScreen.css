@@ -1,0 +1,126 @@
+.form-screen {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 2rem 1rem;
+}
+
+.form-screen .card__body {
+  text-align: left;
+}
+
+.form-screen .card__title {
+  text-align: center;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  margin-top: 0.5rem;
+  width: 100%;
+  max-width: 100%;
+}
+
+.form__hint {
+  margin: -0.25rem 0 0;
+  font-size: 0.8125rem;
+  color: #6b7280;
+}
+
+.form__success {
+  margin: 0;
+  padding: 0.75rem 1rem;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+  color: #065f46;
+  background: #d1fae5;
+  border: 1px solid #6ee7b7;
+  border-radius: 8px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  align-items: stretch;
+  text-align: left;
+}
+
+.field__label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text, #111827);
+}
+
+.field__required {
+  color: #dc2626;
+  font-weight: 700;
+}
+
+.field__input {
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  padding: 0.65rem 0.75rem;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.field__input:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgb(99 102 241 / 0.2);
+}
+
+.field__input--error {
+  border-color: #dc2626;
+}
+
+.field__error {
+  margin: 0;
+  font-size: 0.8125rem;
+  line-height: 1.35;
+  font-weight: 500;
+  color: #b91c1c;
+}
+
+.submit-button {
+  margin-top: 0.25rem;
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: #4f46e5;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.submit-button:hover {
+  background: #4338ca;
+}
+
+.submit-button:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}
+
+.link-button {
+  margin: 0 0 0.5rem;
+  padding: 0;
+  font: inherit;
+  color: #4f46e5;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.link-button:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+  border-radius: 4px;
+}

@@ -1,0 +1,57 @@
+.home-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.home-screen__lead {
+  margin: 0 0 1.25rem;
+  line-height: 1.55;
+  text-align: left;
+}
+
+.home-screen__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.primary-button,
+.secondary-button {
+  width: 100%;
+  padding: 0.65rem 1.1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.primary-button {
+  color: #fff;
+  background: #059669;
+}
+
+.primary-button:hover {
+  background: #047857;
+}
+
+.secondary-button {
+  color: #1e1b4b;
+  background: #e0e7ff;
+}
+
+.secondary-button:hover {
+  background: #c7d2fe;
+}
+
+.primary-button:focus-visible,
+.secondary-button:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 2px;
+}

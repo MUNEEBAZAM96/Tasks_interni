@@ -1,0 +1,26 @@
+.app {
+  min-height: 100vh;
+  background: linear-gradient(160deg, #f8fafc 0%, #eef2ff 100%);
+}
+
+.app__header {
+  text-align: center;
+  padding: 1.5rem 1rem 0.5rem;
+}
+
+.app__title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.app__subtitle {
+  margin: 0.35rem 0 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.app__main {
+  padding-bottom: 2rem;
+}
